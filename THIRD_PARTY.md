@@ -22,3 +22,5 @@
 | Qt / PySide6 | 版本 6.8.3。[Qt 6.8.3 模块源码](https://download.qt.io/official_releases/qt/6.8/6.8.3/submodules/)和 [PySide6 6.8.3 源码](https://download.qt.io/official_releases/QtForPython/pyside6/PySide6-6.8.3-src/)可公开获取。 | 仍需将包内 Qt 模块、插件和 `opengl32sw.dll` 逐一对应到源码、许可证和构建配置，并验证终端用户替换动态库的可行性。 |
 
 现有测试包的许可证收集结果不一定包含每个嵌入库的完整版权声明。上述源码入口是定位材料，不代表已获得该二进制的全部对应源码，也不代表已完成法律审查。在确认这些差距并验证重新打包前，不把测试包作为公开 Release 上传。
+
+通用 GPL 和 LGPL 许可证原文保存在 [third_party/licenses](third_party/licenses)。它们补充现有清单，不能替代对每个组件适用许可证及对应源码的确认。
