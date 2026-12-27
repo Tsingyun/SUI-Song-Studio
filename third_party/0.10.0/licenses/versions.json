@@ -1,0 +1,96 @@
+{
+  "python": "3.10.10 (tags/v3.10.10:aad5f6a, Feb  7 2023, 17:20:36) [MSC v.1929 64 bit (AMD64)]",
+  "PySide6": {
+    "version": "6.8.3",
+    "url": "Homepage, https://pyside.org"
+  },
+  "PySide6_Addons": {
+    "version": "6.8.3",
+    "url": "Homepage, https://pyside.org"
+  },
+  "PySide6_Essentials": {
+    "version": "6.8.3",
+    "url": "Homepage, https://pyside.org"
+  },
+  "shiboken6": {
+    "version": "6.8.3",
+    "url": "Homepage, https://pyside.org"
+  },
+  "glcontext": {
+    "version": "3.1.0",
+    "url": "https://github.com/moderngl/glcontext"
+  },
+  "moderngl": {
+    "version": "5.13.0",
+    "url": "https://github.com/moderngl/moderngl"
+  },
+  "Pillow": {
+    "version": "12.2.0",
+    "url": "Release notes, https://pillow.readthedocs.io/en/stable/releasenotes/index.html"
+  },
+  "av": {
+    "version": "17.1.0",
+    "url": "Bug Tracker, https://github.com/PyAV-Org/PyAV/issues"
+  },
+  "psutil": {
+    "version": "7.2.2",
+    "url": "https://github.com/giampaolo/psutil"
+  },
+  "requests": {
+    "version": "2.31.0",
+    "url": "https://requests.readthedocs.io"
+  },
+  "numpy": {
+    "version": "2.2.6",
+    "url": "homepage, https://numpy.org"
+  },
+  "PyInstaller": {
+    "version": "6.19.0",
+    "url": "Homepage, https://pyinstaller.org"
+  },
+  "certifi": {
+    "version": "2026.2.25",
+    "url": "https://github.com/certifi/python-certifi"
+  },
+  "charset_normalizer": {
+    "version": "3.4.5",
+    "url": "Changelog, https://github.com/jawah/charset_normalizer/blob/master/CHANGELOG.md"
+  },
+  "urllib3": {
+    "version": "2.6.3",
+    "url": "Changelog, https://github.com/urllib3/urllib3/blob/main/CHANGES.rst"
+  },
+  "idna": {
+    "version": "3.21",
+    "url": "Changelog, https://github.com/kjd/idna/blob/master/HISTORY.md"
+  },
+  "PyYAML": {
+    "version": "6.0.3",
+    "url": "https://pyyaml.org/"
+  },
+  "bcrypt": {
+    "version": "5.0.0",
+    "url": "homepage, https://github.com/pyca/bcrypt/"
+  },
+  "cryptography": {
+    "version": "41.0.3",
+    "url": "homepage, https://github.com/pyca/cryptography"
+  },
+  "brotli": {
+    "version": "1.2.0",
+    "url": "https://github.com/google/brotli"
+  },
+  "pyreadline3": {
+    "version": "3.5.6",
+    "url": "Homepage, https://github.com/pyreadline3/pyreadline3"
+  },
+  "cffi": {
+    "version": "2.0.0",
+    "url": "Documentation, https://cffi.readthedocs.io/"
+  },
+  "opencv-python-headless": {
+    "version": "5.0.0.93",
+    "url": "https://github.com/opencv/opencv-python"
+  },
+  "ffmpeg": "ffmpeg version 2025-09-22-git-c9168717bf-full_build-www.gyan.dev Copyright (c) 2000-2025 the FFmpeg developers\nbuilt with gcc 15.2.0 (Rev8, Built by MSYS2 project)\nconfiguration: --enable-gpl --enable-version3 --enable-static --disable-w32threads --disable-autodetect --enable-fontconfig --enable-iconv --enable-gnutls --enable-lcms2 --enable-libxml2 --enable-gmp --enable-bzlib --enable-lzma --enable-libsnappy --enable-zlib --enable-librist --enable-libsrt --enable-libssh --enable-libzmq --enable-avisynth --enable-libbluray --enable-libcaca --enable-libdvdnav --enable-libdvdread --enable-sdl2 --enable-libaribb24 --enable-libaribcaption --enable-libdav1d --enable-libdavs2 --enable-libopenjpeg --enable-libquirc --enable-libuavs3d --enable-libxevd --enable-libzvbi --enable-liboapv --enable-libqrencode --enable-librav1e --enable-libsvtav1 --enable-libvvenc --enable-libwebp --enable-libx264 --enable-libx265 --enable-libxavs2 --enable-libxeve --enable-libxvid --enable-libaom --enable-libjxl --enable-libvpx --enable-mediafoundation --enable-libass --enable-frei0r --enable-libfreetype --enable-libfribidi --enable-libharfbuzz --enable-liblensfun --enable-libvidstab --enable-libvmaf --enable-libzimg --enable-amf --enable-cuda-llvm --enable-cuvid --enable-dxva2 --enable-d3d11va --enable-d3d12va --enable-ffnvcodec --enable-libvpl --enable-nvdec --enable-nvenc --enable-vaapi --enable-libshaderc --enable-vulkan --enable-libplacebo --enable-opencl --enable-libcdio --enable-openal --enable-libgme --enable-libmodplug --enable-libopenmpt --enable-libopencore-amrwb --enable-libmp3lame --enable-libshine --enable-libtheora --enable-libtwolame --enable-libvo-amrwbenc --enable-libcodec2 --enable-libilbc --enable-libgsm --enable-liblc3 --enable-libopencore-amrnb --enable-libopus --enable-libspeex --enable-libvorbis --enable-ladspa --enable-libbs2b --enable-libflite --enable-libmysofa --enable-librubberband --enable-libsoxr --enable-chromaprint --enable-whisper\nlibavutil      60. 13.100 / 60. 13.100\nlibavcodec     62. 15.100 / 62. 15.100\nlibavformat    62.  6.100 / 62.  6.100\nlibavdevice    62.  2.100 / 62.  2.100\nlibavfilter    11.  9.100 / 11.  9.100\nlibswscale      9.  3.100 /  9.  3.100\nlibswresample   6.  2.100 /  6.  2.100\n\nExiting with exit code 0\n"
+}
